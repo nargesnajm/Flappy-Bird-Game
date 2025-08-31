@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Nice font setup (optional, uses system) */
+@layer base {
+  html { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, 'Apple Color Emoji', 'Segoe UI Emoji'; }
+}
+
+/* Re-usable UI bits */
+@layer components {
+  .glass {
+    @apply bg-white/60 backdrop-blur-md rounded-2xl shadow-glass;
+  }
+  .btn {
+    @apply px-4 py-2 rounded-xl font-semibold transition hover:scale-[1.02] active:scale-95;
+  }
+  .btn-primary {
+    @apply btn bg-indigo-600 text-white hover:bg-indigo-700;
+  }
+  .btn-ghost {
+    @apply btn bg-white/70 text-gray-800 hover:bg-white;
+  }
+}
